@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import blog from "../assets/blog.png";
+import blog from "../assets/Blog.png";
 import career from "../assets/career.png";
 
 function Blogs() {

@@ -1,4 +1,4 @@
-import blogImg from "../assets/blog.png";
+import blogImg from "../assets/Blog.png";
 
 function Testblog() {
   return (
